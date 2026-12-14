@@ -778,16 +778,16 @@ function ReportView({ result }) {
               borderRadius: 10
             }}>
               <div style={{
-                width: "13%",
+                width: "17%",
                 background: "#86bc25",
                 borderRadius: "10px 0 0 10px"
               }} />
               <div style={{
-                width: "20%",
+                width: "21%",
                 background: "#e7e0e0"
               }} />
               <div style={{
-                width: "67%",
+                width: "62%",
                 background: "#ef4444",
                 borderRadius: "0 10px 10px 0"
               }} />
@@ -800,9 +800,9 @@ function ReportView({ result }) {
               fontSize: 11,
               fontWeight: 600
             }}>
-              <span style={{ color: "#858585" }}>13% pos.</span>
-              <span style={{ color: "#858585" }}>20% neu.</span>
-              <span style={{ color: "#858585" }}>67% neg.</span>
+              <span style={{ color: "#858585" }}>17% pos.</span>
+              <span style={{ color: "#858585" }}>21% neu.</span>
+              <span style={{ color: "#858585" }}>62% neg.</span>
             </div>
           </div>
         </div>
@@ -817,6 +817,11 @@ function ReportView({ result }) {
           ))}
         </div>
       </div>
+
+      <div style={{ marginTop: 13,marginBottom: 12 , fontSize: 14, color: "#666" }}>
+        Markets: <strong>North</strong> 32% · <strong>East</strong> 22% · <strong>West</strong> 24% · <strong>South</strong> 22% 
+      </div>
+
       <div
         style={{
           display: "flex",
@@ -952,7 +957,7 @@ function ReportPage() {
   const [step, setStep] = useState(-1);
   const [result, setResult] = useState(null);
   const [bridgeLabels, setBridgeLabels] = useState([
-    "19,671 SIGNALS",
+    "19,671 Total Mentions",
     "2,231 Actionable Mentions",
     "12 Brand Perception Lenses",
     "Insights",

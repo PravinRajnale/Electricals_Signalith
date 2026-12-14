@@ -64,7 +64,7 @@ const LENS_TO_FILE = {
     "Digital Experience (App & Web)": "Community-Sentiment-Shift.xlsx",
     "Sustainability & Brand Trust": "Moderation-Governance.xlsx",
     "Safety & Scam Alert": "Misinformation-Clarification.xlsx",
-    "EV Charging":""
+    "EV Charging": ""
 };
 
 const DEFAULT_DATA = [
@@ -72,7 +72,7 @@ const DEFAULT_DATA = [
         lens: "Power Reliability & Outages",
         count: 243,
         percentage: 11,
-       "top_themes":[
+        "top_themes": [
             "Frequent power cuts in hot, humid weeks",
             "Voltage fluctuation & appliance damage",
             "Long restoration after storms/rain",
@@ -341,11 +341,11 @@ const DEFAULT_OVERVIEW_CARDS = [
 
 // ── Source Breakdown Cards Data (progress bar style) ──────────────────────────
 const DEFAULT_SUMMARY_CARDS = [
-    { label: "X (Twitter)", count: 892, percentage: 40, color: "#3b82f6" },
-    { label: "Facebook & Instagram", count: 401, percentage: 18, color: "#8b5cf6" },
-    { label: "Contact Centre", count: 446, percentage: 20, color: "#10b981" },
-    { label: "Reviews & App Store", count: 312, percentage: 14, color: "#f59e0b" },
-    { label: "Employee Reviews", count: 180, percentage: 8, color: "#19baeb" },
+    { label: "E-commerce Reviews", count: 720, percentage: 32, color: "#3b82f6" },
+    { label: "Service & Contact Centre", count: 560, percentage: 25, color: "#8b5cf6" },
+    { label: "X (Twitter)", count: 420, percentage: 19, color: "#10b981" },
+    { label: "Facebook, Instagram & YouTube", count: 351, percentage: 16, color: "#f59e0b" },
+    { label: "Employee & Dealer Feedback", count: 180, percentage: 8, color: "#19baeb" }
 ];
 
 // ── Icons (all black) ─────────────────────────────────────────────────────────

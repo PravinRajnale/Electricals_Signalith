@@ -8,57 +8,57 @@ const themes = [
     {
         tag: "High · Rising",
         tone: "red",
-        title: "Smart Meters",
+        title: "Product Quality & Reliability",
         points: [
-            "Mentions doubled in the final four weeks (17 → 35 a week) as meter replacements expanded to new areas. 'Meter running fast' is 41% of the lens.",
-            "A reshared video claiming new meters 'double your bill' (posted 3 Nov) drew 2,400+ shares and now appears in replies to unrelated complaints.",
-            "About 1 in 3 high-bill complaints in Billing now mention the new meter, so the story is spilling across lenses.",
+            "Mentions more than doubled, from 18 a week in September to 43 a week in November. The BLDC 'stops or slows after voltage fluctuation' theme roughly tripled",
+            "The fault clusters in one model series sold March–May 2026 and in cities with unstable supply. It shows up in reviews, service logs and dealer returns alike",
+            "It became visible across sources weeks before it showed up in the product's star rating"
         ],
     },
     {
         tag: "High · Sustained",
         tone: "red",
-        title: "Power Reliability & Outages",
+        title: "After-Sales Service & Repairs",
         points: [
-            "The largest lens: 386 mentions (17%), 85% negative, steady at about 30 a week across the period.",
-            "The week of 22 Sep (heat-and-humidity spell and storms) hit 3x the weekly average. Videos of dark streets get about 5x the engagement.",
-            "Appliance-damage claims increasingly tag consumer forums and ask for compensation.",
+            "336 mentions (15%), 78% negative and steady across the period.",
+            "Median technician wait of about 5 days. Spare-part shortages overlap with the BLDC cluster"
         ],
     },
     {
         tag: "High · Episodic",
         tone: "red",
-        title: "Billing & Payments",
+        title: "Warranty & Replacement",
         points: [
-            "342 mentions, 78% negative, peaking in the week after each monthly bill run.",
-            "'Payment debited but not reflected' (21%) leads to disconnection notices, the fastest-escalating threads on X.",
+            "Rejected claims and replacement delays peak after each sale event.",
+            "Fast replacements often turn detractors into public promoters."
+        ],
+    },
+    {
+        tag: "High · Watch",
+        tone: "red",
+        title: "Safety Concerns",
+        points: [
+            "Only 75 mentions, but each carries high reputational and legal risk: overheating, shocks and sparking.",
+            "Water heater mentions are starting to appear with the onset of winter.",
         ],
     },
     {
         tag: "Medium · New",
         tone: "orange",
-        title: "Safety & Scam Alerts",
+        title: "Counterfeits & Dealer Practices",
         points: [
-            "A new wave of fake 'power will be disconnected tonight' SMS began in late October and now makes up 46% of the lens.",
-            "Customers tag the brand to ask whether messages are genuine. The median reply time of about 9 hours is long enough for victims to pay.",
-        ],
-    },
-    {
-        tag: "Medium · Episodic",
-        tone: "orange",
-        title: "Tariffs & Charges",
-        points: [
-            "Surcharge confusion (37%) spikes whenever the surcharge line on the bill changes.",
-            "Bill screenshots asking 'what is this charge?' draw long comment threads that peers and news pages pick up.",
+            "Fake-product listings rose sharply in the last four weeks.",
+            "Buyers discover fakes when their warranty is rejected, and then blame the brand"
+           
         ],
     },
     {
         tag: "Structural",
         tone: "amber",
-        title: "Customer Service & Requests",
+        title: "Employee & Channel Partner Voice",
         points: [
-            "The common thread behind the other lenses: 34% of mentions involve multiple follow-ups, with a median of about 4.5 days from first post to resolution.",
-            "'Closed without resolution' is the top trigger for grievance-forum escalation. Employee reviews describe the same backlog.",
+            "Technicians and dealers flagged BLDC returns and missing spare parts first.",
+            "Training gaps on BLDC products lead to misdiagnosis and repeat visits.",
         ],
     },
 ];
@@ -119,8 +119,7 @@ export default function RiskThemes() {
                     <strong className="font-semibold">
                         Strengths to amplify:
                     </strong>{" "}
-                    Outage Communication · Rooftop Solar · Sustainability &amp; Brand
-                    Trust → see Recommendations
+                    Product Performance & Features . Energy Savings & Sustainability . Design & Aesthetics  → see Recommendations
                 </span>
             </div>
         </section>

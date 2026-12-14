@@ -117,8 +117,8 @@ function BrandPerceptionLayout() {
     <div className="min-h-screen bg-[#f5f5f5]">
 
       <Navbar
-        name="Signalyst – Early Signals"
-        subname="Client: Leading Indian power utility"
+        name="Signalith – Early Signals"
+        subname="Client: Leading Indian consumer electricals brand"
         className={{
           wrapper: "bg-white border-b border-[#D1D5DB] h-18 flex items-center justify-between px-4",
           left: "flex items-center",
@@ -182,7 +182,7 @@ function BrandInfringementLayout() {
 function App() {
   return (
     // <BrowserRouter>
-      <BrowserRouter basename="/Social-Media-Governance-AI">
+      <BrowserRouter basename="/Electricals_Signalith">
       <Routes>
 
         <Route path="/" element={<Index />} />

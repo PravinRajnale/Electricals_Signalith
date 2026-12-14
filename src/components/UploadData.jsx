@@ -19,18 +19,18 @@ const PLATFORM_DATA = [
 ];
 
 const CLASSIFICATION_DATA = [
-  { category: "Power Reliability & Outages",  pct: 17 },
-  { category: "Billing & Payments",  pct: 15 },
-  { category: "Customer Service & Requests", pct: 13 },
-  { category: "Smart Meters",    pct: 10 },
-  { category: "Outage Communication",      pct: 8 },
-  { category: "Employee Voice",      pct: 8 },
-  { category: "Tariffs & Charges",         pct: 6 },
-  { category: "Rooftop Solar",       pct: 6 },
-  { category: "Digital Experience (App & Web)",       pct: 5 },
-  { category: "Sustainability & Brand Trust",     pct: 4 },
-  { category: "Safety & Scam Alerts",        pct: 4 },
-  { category: "EV Charging",           pct: 4 },
+ { category: "Product Quality & Reliability", pct: 16 },
+  { category: "After-Sales Service & Repairs", pct: 15 },
+  { category: "Warranty & Replacement", pct: 10 },
+  { category: "Product Performance & Features", pct: 10 },
+  { category: "Employee & Channel Partner Voice", pct: 8 },
+  { category: "Delivery & Order Experience", pct: 8 },
+  { category: "Installation & Technician Experience", pct: 8 },
+  { category: "Price & Value for Money", pct: 7 },
+  { category: "Energy Savings & Sustainability", pct: 6 },
+  { category: "Design & Aesthetics", pct: 5 },
+  { category: "Counterfeits & Dealer Practices", pct: 4 },
+  { category: "Safety Concerns", pct: 3 }
 ];
 
 const SENTIMENT_DATA = { positive: 33, neutral: 46, negative: 21 };
@@ -311,9 +311,9 @@ function UploadData({ setStep, step, setResult }) {
         message: "Signal Ingestion Agent",
         time: 15000,
         details: [
-          "Aggregating social, customer and employee signals from uploaded dataset",
+          "Aggregating reviews, service logs, social and dealer signals",
           "Interpreting data structure, format and metadata",
-          "Detecting language variations (English, Hindi, Hinglish)",
+          "Detecting languages (English, Hindi, Hinglish)",
           "Validating data schema and columns",
         ],
         onHalfway: () => { setShowDetails(false); setShowStep0Panel(true); },
@@ -323,11 +323,10 @@ function UploadData({ setStep, step, setResult }) {
         message: "Data Cleaning Agent",
         time: 1000,
         details: [
-          "Eliminating duplicate posts and redundant conversations",
-          "Standardizing text structure for consistent analysis",
-          "Removing incomplete or irrelevant entries",
-          "Resolving encoding inconsistencies and special characters",
-          "Harmonizing timestamps and numerical formats",
+          "Removing duplicates, reposts and spam ",
+          "Removing unrelated keyword matches ",
+          "Separating peer-brand mentions for benchmarking",
+          "Keeping only brand-relevant mentions",
         ],
         onHalfway: null,
       },
@@ -349,8 +348,9 @@ function UploadData({ setStep, step, setResult }) {
         message: "Brand Intelligence & Insight Agent",
         time: 13000,
         details: [
-          "Measuring sentiment distribution across brand perception lenses",
-          "Separating positive narratives to amplify from issues to fix",
+          "Measuring sentiment across perception lenses, regions and product categories",
+          "Linking the same issue across sources",
+          "Ranking risks by severity and momentum",
           "Identifying dominant themes and emerging narratives",
           "Detecting potential reputation risks and customer pain points",
           "Generating strategic CX and brand perception insights",
