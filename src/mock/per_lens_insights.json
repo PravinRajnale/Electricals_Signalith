@@ -1,0 +1,183 @@
+[
+    {
+        "lens":"Power Reliability & Outages",
+        "top_themes":[
+            "Frequent power cuts in hot, humid weeks",
+            "Voltage fluctuation & appliance damage",
+            "Long restoration after storms/rain",
+            "Repeated night-time tripping"
+        ],
+        "key_insights":[
+            "Outage complaints spiked about 3x during the late-September heat-and-humidity spell and post-monsoon storms, clustered in a few feeder areas. Posts with videos of dark streets get about 5x the engagement, making this the biggest viral risk.",
+            "Appliance-damage claims linked to voltage fluctuation are rising, and more of them mention compensation and consumer forums. That creates reputational and legal exposure"
+        ],
+        "count": 386,
+        "percentage": 17
+    },
+    {
+        "lens": "Billing & Payments",
+        "top_themes": [
+            "Unexpectedly high bills",
+            "Bills on average/estimated readings",
+            "Payment debited but not reflected",
+            "Delayed security-deposit refunds"
+            
+        ],
+        "key_insights": [
+            "About 1 in 3 billing complaints follow a meter replacement. Customers blame the new meter for the high bill, so this issue feeds the Smart Meter narrative",
+            "Payment not reflected' cases trigger disconnection warnings. These are high-anger threads that escalate fastest on X."
+        ],
+        "count": 342,
+        "percentage": 15
+    },
+    {
+        "lens": "Customer Service & Requests",
+        "top_themes": [
+            "Multiple follow-ups for the same complaint",
+            "Helpline wait times",
+            "Delays in new connection / load change",
+            "Complaints closed without resolution"
+        ],
+        "key_insights": [
+            "Customers post their complaint numbers publicly after 3 or more follow-ups. The median time from first post to resolution is about 4.5 days.",
+            "Closed without resolution' is the strongest trigger for escalation to the grievance forum and for tagging regulators."
+        ],
+        "count": 284,
+        "percentage": 13
+    },
+    {
+        "lens": "Smart Meters",
+        "top_themes": [
+            "New meter running fast' perception",
+            "Prepaid balance & recharge confusion",
+            "Installation without prior notice",
+            "Meter data not visible in app"
+        ],
+        "key_insights": [
+            "Videos claiming smart meters inflate bills are being widely reshared. The trust gap is about understanding, not faulty meters.",
+            "Customers who check their daily usage in the app complain far less, which makes this a clear education opportunity."
+        ],
+        "count": 226,
+        "percentage": 10
+    },
+    {
+        "lens": "Outage Communication",
+        "top_themes": [
+            "Praise for proactive SMS/WhatsApp outage alerts",
+            "Quick X helpdesk replies with restoration time",
+            "No estimated restoration time given",
+            "No alerts for unplanned outages"
+        ],
+        "key_insights": [
+            "Planned-maintenance alerts are widely appreciated, and customers compare the brand favourably with other utilities ('at least they inform us'). This is a genuine differentiator.",
+            "The gap is unplanned outages. When no restoration time is shared, sentiment flips fast, and the same customers who praise the alerts complain loudest."
+        ],
+        "count": 172,
+        "percentage": 8
+    },
+    {
+        "lens": "Tariffs & Charges",
+        "top_themes":[
+            "Confusion over fuel/power purchase surcharge",
+            "Tariff hike announcements",
+            "Higher fixed charges",
+            "Subsidy not reflected in bill"
+        ],
+        "key_insights": [
+            "Surcharge line items are poorly understood. Bill screenshots asking 'what is this charge?' draw heavy comment threads.",
+            "Subsidy complaints peak right after each billing cycle. Because the timing is predictable, the brand can communicate ahead of it."
+        ],
+        "count": 141,
+        "percentage": 6
+    },
+    {
+        "lens": "Rooftop Solar",
+        "top_themes": [
+            "Visible savings on electricity bills",
+            "Smooth installation experience",
+            "Delays in net-meter installation",
+            "Government subsidy disbursement delays"
+        ],
+        "key_insights": [
+            "Customers proudly share near-zero bill screenshots. This is authentic, high-engagement advocacy content.",
+            "Net-meter delays (weeks between panel installation and net meter) turn promoters into detractors. They are the main brake on this positive story."
+        ],
+        "count": 180,
+        "percentage": 8
+    },
+    {
+        "lens": "Employee Voice",
+        "top_themes": [
+            "Field staff workload in peak season",
+            "Outdated internal systems & tools",
+            "Limited career growth",
+            "Safety concerns for line staff"
+        ],
+        "key_insights": [
+            "Frontline staff describe the same pain as customers: old systems and complaint backlogs. This links employee experience directly to customer experience.",
+            "Workload complaints rise in the same weeks as customer outage complaints, so fixing the process helps both groups."
+        ],
+        "count": 180,
+        "percentage": 8
+    },
+    {
+        "lens": "Digital Experience (App & Web)",
+        "top_themes": [
+            "App crashes & OTP/login issues",
+            "Payment failures in app",
+            "Unable to download bill",
+            "Chatbot not understanding queries"
+        ],
+        "key_insights": [
+        "App complaints cluster around bill due dates, which points to a capacity issue.",
+        "Failed app payments push customers to the contact centre, adding avoidable service load."
+        ],
+        "count": 104,
+        "percentage":5
+    },
+    {
+        "lens": "Sustainability & Brand Trust",
+        "top_themes": [
+            "Trust in the group's legacy & ethics",
+            "Appreciation for community initiatives",
+            "Scepticism about green-energy claims",
+            "Big brand, poor local service' contrast"
+        ],
+        "key_insights": [
+        "The parent group's reputation is a strong trust anchor. Customers defend the brand even while complaining.",
+        "Scepticism rises when green messaging goes out during outage periods, so timing matters."
+        ],
+        "count": 96,
+        "percentage": 4
+    },
+    {
+        "lens": "Safety & Scam Alert",
+        "top_themes": [
+            "Fake 'power disconnected tonight' SMS",
+            "Fraud calls asking to download apps / pay",
+            "Requests to verify official helpline",
+            "Exposed wires & safety hazards reported"
+        ],
+        "key_insights": [
+        "Scam SMS using the brand name are rising, and customers tag the brand to ask whether messages are genuine. Slow replies risk customers losing money and blaming the brand.",  
+        "Customers actively warn each other, so the brand has an opening to become the trusted source on scams." 
+        ],
+        "count": 82,
+        "percentage": 4
+    },
+     {
+        "lens": "EV Charging",
+        "top_themes": [
+            "Chargers offline / not working",
+            "App shows wrong availability",
+            "Payment issues at chargers",
+            "Chargers blocked by non-EV cars"
+        ],
+        "key_insights": [
+        "EV owners are a vocal, influential community, and a single post about an offline highway charger can reach thousands.",
+        "The main frustration is that charger status in the app doesn't match reality."
+        ],
+        "count": 81,
+        "percentage": 4
+    }
+]
