@@ -1,183 +1,182 @@
 [
     {
-        "lens":"Power Reliability & Outages",
-        "top_themes":[
-            "Frequent power cuts in hot, humid weeks",
-            "Voltage fluctuation & appliance damage",
-            "Long restoration after storms/rain",
-            "Repeated night-time tripping"
-        ],
-        "key_insights":[
-            "Outage complaints spiked about 3x during the late-September heat-and-humidity spell and post-monsoon storms, clustered in a few feeder areas. Posts with videos of dark streets get about 5x the engagement, making this the biggest viral risk.",
-            "Appliance-damage claims linked to voltage fluctuation are rising, and more of them mention compensation and consumer forums. That creates reputational and legal exposure"
-        ],
-        "count": 386,
-        "percentage": 17
-    },
-    {
-        "lens": "Billing & Payments",
+        "lens": "Product Quality & Reliability",
         "top_themes": [
-            "Unexpectedly high bills",
-            "Bills on average/estimated readings",
-            "Payment debited but not reflected",
-            "Delayed security-deposit refunds"
-            
+            "BLDC fan stops or slows after voltage fluctuation",
+            "Early failure within months",
+            "Humming or noise after a few months",
+            "Wobbling or blade imbalance"
         ],
         "key_insights": [
-            "About 1 in 3 billing complaints follow a meter replacement. Customers blame the new meter for the high bill, so this issue feeds the Smart Meter narrative",
-            "Payment not reflected' cases trigger disconnection warnings. These are high-anger threads that escalate fastest on X."
+            "Complaints that BLDC fans stop or slow down after voltage fluctuations roughly tripled in six weeks. They cluster in one model series bought between March and May 2026, and in cities with unstable supply (Patna, Lucknow, Kolkata).",
+            "The same fault appears in service-centre logs, e-commerce reviews and dealer returns. This cross-source pattern points to a likely component issue, not misuse, and was visible weeks before it reached the product's star rating."
         ],
-        "count": 342,
+        "count": 362,
+        "percentage": 16
+    },
+    {
+        "lens": "After-Sales Service & Repairs",
+        "top_themes": [
+            "Technician visit delays",
+            "Repeat visits for the same fault",
+            "Spare parts not available",
+            "Service centre unreachable"
+        ],
+        "key_insights": [
+            "The median wait for a technician visit is about 5 days. Customers start posting publicly after the second missed appointment.",
+            "'Spare part not available' complaints overlap with the BLDC fault cluster, so service capacity and product quality are compounding each other."
+        ],
+        "count": 336,
         "percentage": 15
     },
     {
-        "lens": "Customer Service & Requests",
+        "lens": "Warranty & Replacement",
         "top_themes": [
-            "Multiple follow-ups for the same complaint",
-            "Helpline wait times",
-            "Delays in new connection / load change",
-            "Complaints closed without resolution"
+            "Warranty claim rejected",
+            "Replacement delays",
+            "Proof of purchase / bill disputes",
+            "Confusion over warranty on online purchases"
         ],
         "key_insights": [
-            "Customers post their complaint numbers publicly after 3 or more follow-ups. The median time from first post to resolution is about 4.5 days.",
-            "Closed without resolution' is the strongest trigger for escalation to the grievance forum and for tagging regulators."
+            "Rejected claims peak in the weeks after sale events, when online buyers find that their invoice or registration isn't accepted.",
+            "Customers who get a fast replacement often post positive follow-ups, so warranty handling is one of the quickest ways to win back a detractor."
         ],
-        "count": 284,
-        "percentage": 13
-    },
-    {
-        "lens": "Smart Meters",
-        "top_themes": [
-            "New meter running fast' perception",
-            "Prepaid balance & recharge confusion",
-            "Installation without prior notice",
-            "Meter data not visible in app"
-        ],
-        "key_insights": [
-            "Videos claiming smart meters inflate bills are being widely reshared. The trust gap is about understanding, not faulty meters.",
-            "Customers who check their daily usage in the app complain far less, which makes this a clear education opportunity."
-        ],
-        "count": 226,
+        "count": 228,
         "percentage": 10
     },
     {
-        "lens": "Outage Communication",
+        "lens": "Product Performance & Features",
         "top_themes": [
-            "Praise for proactive SMS/WhatsApp outage alerts",
-            "Quick X helpdesk replies with restoration time",
-            "No estimated restoration time given",
-            "No alerts for unplanned outages"
+            "Strong air delivery",
+            "Remote and smart features loved",
+            "Remote stops working",
+            "Air delivery lower than claimed"
         ],
         "key_insights": [
-            "Planned-maintenance alerts are widely appreciated, and customers compare the brand favourably with other utilities ('at least they inform us'). This is a genuine differentiator.",
-            "The gap is unplanned outages. When no restoration time is shared, sentiment flips fast, and the same customers who praise the alerts complain loudest."
+            "Air delivery is the most praised attribute, and reviews comparing it favourably with other brands get the most 'helpful' votes.",
+            "Remote failures are the main drag on an otherwise positive lens, and they are often fixed by a simple battery or pairing step that customers don't know about."
+        ],
+        "count": 212,
+        "percentage": 10
+    },
+    {
+        "lens": "Installation & Technician Experience",
+        "top_themes": [
+            "Installation charges not disclosed",
+            "Installation delayed after delivery",
+            "Unprofessional technician behaviour",
+            "Product damaged during installation"
+        ],
+        "key_insights": [
+            "'Hidden installation charges' is the top installation complaint and peaks after online sale events.",
+            "Delays between delivery and installation leave customers with a boxed fan for days, a frequent trigger for angry posts."
+        ],
+        "count": 166,
+        "percentage": 8
+    },
+    {
+        "lens": "Delivery & Order Experience",
+        "top_themes": [
+            "Damaged on delivery",
+            "Late delivery during sale events",
+            "Wrong model delivered",
+            "Return pickup delays"
+        ],
+        "key_insights": [
+            "Delivery complaints spike during festive sale weeks, when volumes peak and packaging damage rises.",
+            "Customers rarely separate the marketplace from the brand, so delivery failures land on the brand's rating."
         ],
         "count": 172,
         "percentage": 8
     },
     {
-        "lens": "Tariffs & Charges",
-        "top_themes":[
-            "Confusion over fuel/power purchase surcharge",
-            "Tariff hike announcements",
-            "Higher fixed charges",
-            "Subsidy not reflected in bill"
+        "lens": "Price & Value for Money",
+        "top_themes": [
+            "Price higher than other brands",
+            "Price increase this season",
+            "Discounts only online, not at dealers",
+            "Confusion between MRP and selling price"
         ],
         "key_insights": [
-            "Surcharge line items are poorly understood. Bill screenshots asking 'what is this charge?' draw heavy comment threads.",
-            "Subsidy complaints peak right after each billing cycle. Because the timing is predictable, the brand can communicate ahead of it."
+            "Price is rarely the main complaint on its own. It becomes one when combined with a quality or service failure ('paid premium, got poor service').",
+            "Gaps between online and dealer prices push customers to buy online, then blame dealers for not matching."
         ],
-        "count": 141,
+        "count": 164,
+        "percentage": 7
+    },
+    {
+        "lens": "Energy Savings & Sustainability",
+        "top_themes": [
+            "BLDC electricity bill savings",
+            "5-star energy rating appreciated",
+            "Savings lower than claimed",
+            "Packaging waste"
+        ],
+        "key_insights": [
+            "Customers share electricity bills showing BLDC savings. This is authentic, high-engagement advocacy content ahead of summer.",
+            "When the BLDC fault hits, the savings story turns into a 'not worth it' narrative, so fixing quality protects this strength."
+        ],
+        "count": 128,
         "percentage": 6
     },
     {
-        "lens": "Rooftop Solar",
+        "lens": "Design & Aesthetics",
         "top_themes": [
-            "Visible savings on electricity bills",
-            "Smooth installation experience",
-            "Delays in net-meter installation",
-            "Government subsidy disbursement delays"
+            "Premium look and finish",
+            "Colour options match home decor",
+            "Finish fading or peeling",
+            "Limited designs in the budget range"
         ],
         "key_insights": [
-            "Customers proudly share near-zero bill screenshots. This is authentic, high-engagement advocacy content.",
-            "Net-meter delays (weeks between panel installation and net meter) turn promoters into detractors. They are the main brake on this positive story."
+            "Photos of installed fans in decorated homes are the most liked brand content created by customers.",
+            "Buyers in the budget range ask for the same designs at lower prices, which is a clear product opportunity."
         ],
-        "count": 180,
-        "percentage": 8
+        "count": 112,
+        "percentage": 5
     },
     {
-        "lens": "Employee Voice",
+        "lens": "Counterfeits & Dealer Practices",
         "top_themes": [
-            "Field staff workload in peak season",
-            "Outdated internal systems & tools",
-            "Limited career growth",
-            "Safety concerns for line staff"
+            "Fake or duplicate products sold online",
+            "Dealers charging above MRP",
+            "Dealers pushing other brands",
+            "Grey-market products without warranty"
         ],
         "key_insights": [
-            "Frontline staff describe the same pain as customers: old systems and complaint backlogs. This links employee experience directly to customer experience.",
-            "Workload complaints rise in the same weeks as customer outage complaints, so fixing the process helps both groups."
-        ],
-        "count": 180,
-        "percentage": 8
-    },
-    {
-        "lens": "Digital Experience (App & Web)",
-        "top_themes": [
-            "App crashes & OTP/login issues",
-            "Payment failures in app",
-            "Unable to download bill",
-            "Chatbot not understanding queries"
-        ],
-        "key_insights": [
-        "App complaints cluster around bill due dates, which points to a capacity issue.",
-        "Failed app payments push customers to the contact centre, adding avoidable service load."
-        ],
-        "count": 104,
-        "percentage":5
-    },
-    {
-        "lens": "Sustainability & Brand Trust",
-        "top_themes": [
-            "Trust in the group's legacy & ethics",
-            "Appreciation for community initiatives",
-            "Scepticism about green-energy claims",
-            "Big brand, poor local service' contrast"
-        ],
-        "key_insights": [
-        "The parent group's reputation is a strong trust anchor. Customers defend the brand even while complaining.",
-        "Scepticism rises when green messaging goes out during outage periods, so timing matters."
+            "Fake-product listings rose sharply in the last four weeks, mostly on smaller marketplaces and social sellers.",
+            "Customers who buy fakes discover it only when their warranty claim is rejected, and then blame the brand."
         ],
         "count": 96,
         "percentage": 4
     },
     {
-        "lens": "Safety & Scam Alert",
+        "lens": "Safety Concerns",
         "top_themes": [
-            "Fake 'power disconnected tonight' SMS",
-            "Fraud calls asking to download apps / pay",
-            "Requests to verify official helpline",
-            "Exposed wires & safety hazards reported"
+            "Burning smell or overheating",
+            "Electric shock from product body",
+            "Sparking at switch or regulator",
+            "Water heater leak or pressure issue"
         ],
         "key_insights": [
-        "Scam SMS using the brand name are rising, and customers tag the brand to ask whether messages are genuine. Slow replies risk customers losing money and blaming the brand.",  
-        "Customers actively warn each other, so the brand has an opening to become the trusted source on scams." 
+            "Volume is low, but every mention carries high reputational and legal risk. Each one needs a same-day response and a service visit.",
+            "Water heater safety mentions are starting to appear as winter begins, which is a seasonal risk to watch."
         ],
-        "count": 82,
-        "percentage": 4
+        "count": 75,
+        "percentage": 3
     },
-     {
-        "lens": "EV Charging",
+    {
+        "lens": "Employee & Channel Partner Voice",
         "top_themes": [
-            "Chargers offline / not working",
-            "App shows wrong availability",
-            "Payment issues at chargers",
-            "Chargers blocked by non-EV cars"
+            "Spare-part shortages at service centres",
+            "Technician workload in peak season",
+            "Dealer margin and credit pressure",
+            "Training gaps on new BLDC products"
         ],
         "key_insights": [
-        "EV owners are a vocal, influential community, and a single post about an offline highway charger can reach thousands.",
-        "The main frustration is that charger status in the app doesn't match reality."
+            "Technicians and dealers flagged the BLDC returns and missing spare parts before customers went public. Internal voices were the earliest warning signal.",
+            "Training gaps on BLDC products."
         ],
-        "count": 81,
-        "percentage": 4
+        "count": 180,
+        "percentage": 8
     }
 ]

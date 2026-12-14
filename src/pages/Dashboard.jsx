@@ -21,18 +21,18 @@ const SEVERITY_COLORS = {
   strength: "#1b5e20",  // green  → STRENGTH
 };
 const SEVERITY_TAGS = {
-  "Power Reliability & Outages": { label: "HIGH · SUSTAINED", level: "high" },
-  "Billing & Payments": { label: "HIGH · EPISODIC", level: "high" },
-  "Customer Service & Requests": { label: "STRUCTURAL", level: "medium" },
-  "Smart Meters": { label: "HIGH · RISING", level: "high" },
-  "Outage Communication": { label: "STRENGTH", level: "strength" },
-  "Tariffs & Charges": { label: "MEDIUM · EPISODIC", level: "medium" },
-  "Rooftop Solar": { label: "STRENGTH", level: "strength" },
-  "Employee Voice": { label: "LOW–MED · WATCH", level: "low" },
-  "Digital Experience (App & Web)": { label: "MEDIUM · EPISODIC", level: "medium" },
-  "Sustainability & Brand Trust": { label: "STRENGTH", level: "strength" },
-  "Safety & Scam Alert": { label: "MEDIUM · NEW", level: "medium" },
-  "EV Charging": { label: "LOW–MED · WATCH", level: "low" },
+  "Product Quality & Reliability": { label: "HIGH · RISING", level: "high" },
+  "After-Sales Service & Repairs": { label: "HIGH · SUSTAINED", level: "high" },
+  "Warranty & Replacement": { label: "HIGH · EPISODIC", level: "high" },
+  "Product Performance & Features": { label: "STRENGTH", level: "strength" },
+  "Installation & Technician Experience": { label: "MEDIUM · EPISODIC", level: "medium" },
+  "Delivery & Order Experience": { label: "MEDIUM · EPISODIC", level: "medium" },
+  "Price & Value for Money": { label: "MEDIUM · SUSTAINED", level: "medium" },
+  "Energy Savings & Sustainability": { label: "STRENGTH", level: "strength" },
+  "Design & Aesthetics": { label: "STRENGTH", level: "strength" },
+  "Counterfeits & Dealer Practices": { label: "MEDIUM · NEW", level: "medium" },
+  "Safety Concerns": { label: "HIGH · WATCH", level: "high" },
+  "Employee & Channel Partner Voice": { label: "STRUCTURAL", level: "medium" },
 };
 // Uses item.severity / item.severity_level from the API if present,
 // otherwise falls back to the SEVERITY_TAGS map above.
@@ -60,7 +60,7 @@ const THEME_STYLES = {
   },
 };
 const THEME_PCTS = {
-  "Power Reliability & Outages": [38, 24, 22, 16],
+  "Product Quality & Reliability": [38, 24, 22, 16],
   "Billing & Payments": [36, 27, 21, 16],
   "Customer Service & Requests": [34, 26, 22, 18],
   "Smart Meters": [41, 23, 20, 16],
@@ -75,18 +75,18 @@ const THEME_PCTS = {
 };
 // Type of each theme, in the SAME order as THEME_PCTS / item.top_themes
 const THEME_TYPES = {
-  "Power Reliability & Outages": ["negative", "negative", "negative", "negative"],
-  "Billing & Payments": ["negative", "negative", "negative", "negative"],
-  "Customer Service & Requests": ["negative", "negative", "negative", "negative"],
-  "Smart Meters": ["negative", "negative", "negative", "negative"],
-  "Outage Communication": ["positive", "positive", "negative", "negative"],
-  "Tariffs & Charges": ["negative", "negative", "negative", "negative"],
-  "Rooftop Solar": ["positive", "positive", "negative", "negative"],
-  "Employee Voice": ["negative", "negative", "negative", "negative"],
-  "Digital Experience (App & Web)": ["negative", "negative", "negative", "negative"],
-  "Sustainability & Brand Trust": ["positive", "positive", "negative", "negative"],
-  "Safety & Scam Alert": ["negative", "negative", "negative", "negative"],
-  "EV Charging": ["negative", "negative", "negative", "negative"],
+  "Product Quality & Reliability": ["negative", "negative", "negative", "negative"],
+  "After-Sales Service & Repairs": ["negative", "negative", "negative", "negative"],
+  "Warranty & Replacement": ["negative", "negative", "negative", "negative"],
+  "Product Performance & Features": ["positive", "positive", "negative", "negative"],
+  "Installation & Technician Experience": ["negative", "negative", "negative", "negative"],
+  "Delivery & Order Experience": ["negative", "negative", "negative", "negative"],
+  "Price & Value for Money": ["negative", "negative", "negative", "negative"],
+  "Energy Savings & Sustainability": ["positive", "positive", "negative", "negative"],
+  "Design & Aesthetics": ["positive", "positive", "negative", "negative"],
+  "Counterfeits & Dealer Practices": ["negative", "negative", "negative", "negative"],
+  "Safety Concerns": ["negative", "negative", "negative", "negative"],
+  "Employee & Channel Partner Voice": ["negative", "negative", "negative", "negative"],
 };
 // Supports both plain strings and { text, type, pct } objects from the API
 const getThemeText = (theme) =>
@@ -101,7 +101,7 @@ const getThemeType = (theme, index, lens) => {
 };
 // Dummy lens definitions for tooltip
 const LENS_DEFINITIONS = {
-  "Power Reliability & Outages": "Measures the presence of potentially misleading, exaggerated, or unverified information about the brand circulating on social media.",
+  "Product Quality & Reliability": "Measures the presence of potentially misleading, exaggerated, or unverified information about the brand circulating on social media.",
   // This lens evaluates claims made by users, influencers, or unofficial sources that may create confusion, misinformation, or reputational risk if left unaddressed.",
   "Billing & Payments": "Measures whether the brand acknowledges customer queries, complaints, or issues in comments and how consistently it provides responses.",
   "Smart Meters": "Evaluates whether brand replies attempt to resolve the issue (guidance, support contact, escalation) rather than giving generic responses.",
@@ -117,7 +117,7 @@ const LENS_DEFINITIONS = {
 };
 
 const LENS_TO_FILE = {
-  "Power Reliability & Outages": `${import.meta.env.BASE_URL}Excels/Suspicious Claims & Information.xlsx`,
+  "Product Quality & Reliability": `${import.meta.env.BASE_URL}Excels/Suspicious Claims & Information.xlsx`,
   "Billing & Payments": `${import.meta.env.BASE_URL}Excels/Billing & Payments.xlsx`,
   "Customer Service & Requests": `${import.meta.env.BASE_URL}Excels/Customer Service & Requests.xlsx`,
   "Smart Meters": `${import.meta.env.BASE_URL}Excels/Smart Meters.xlsx`,
@@ -130,65 +130,65 @@ const LENS_TO_FILE = {
   "Safety & Scam Alert": `${import.meta.env.BASE_URL}Excels/Safety & Scam Alert.xlsx`,
 };
 const SENTIMENT_DATA = {
-  "Power Reliability & Outages": {
+  "Product Quality & Reliability": {
     positive: 3,
-    neutral: 12,
-    negative: 85,
+    neutral: 15,
+    negative: 82,
   },
-  "Billing & Payments": {
-    positive: 4,
-    neutral: 18,
+  "After-Sales Service & Repairs": {
+    positive: 5,
+    neutral: 17,
     negative: 78,
   },
-  "Customer Service & Requests": {
+  "Warranty & Replacement": {
     positive: 6,
     neutral: 20,
     negative: 74,
   },
-  "Smart Meters": {
-    positive: 5,
-    neutral: 22,
-    negative: 73,
+  "Product Performance & Features": {
+    positive: 52,
+    neutral: 18,
+    negative: 30,
   },
-  "Outage Communication": {
-    positive: 46,
-    neutral: 16,
-    negative: 38,
-  },
-  "Tariffs & Charges": {
-    positive: 2,
-    neutral: 25,
-    negative: 73,
-  },
-  "Rooftop Solar": {
-    positive: 48,
-    neutral: 16,
-    negative: 36,
-  },
-  "Employee Voice": {
-    positive: 9,
-    neutral: 29,
-    negative: 62,
-  },
-  "Digital Experience (App & Web)": {
-    positive: 6,
-    neutral: 21,
-    negative: 73,
-  },
-  "Sustainability & Brand Trust": {
-    positive: 55,
+  "Installation & Technician Experience": {
+    positive: 8,
     neutral: 24,
-    negative: 21,
+    negative: 68,
   },
-  "Safety & Scam Alert": {
-    positive: 7,
-    neutral: 33,
-    negative: 60,
+  "Delivery & Order Experience": {
+    positive: 10,
+    neutral: 22,
+    negative: 68,
   },
-  "EV Charging": {
-    positive: 5,
+  "Price & Value for Money": {
+    positive: 12,
+    neutral: 30,
+    negative: 58,
+  },
+  "Energy Savings & Sustainability": {
+    positive: 56,
+    neutral: 26,
+    negative: 18,
+  },
+  "Design & Aesthetics": {
+    positive: 60,
     neutral: 20,
-    negative: 75,
+    negative: 20,
+  },
+  "Counterfeits & Dealer Practices": {
+    positive: 2,
+    neutral: 28,
+    negative: 70,
+  },
+  "Safety Concerns": {
+    positive: 0,
+    neutral: 20,
+    negative: 80,
+  },
+  "Employee & Channel Partner Voice": {
+    positive: 18,
+    neutral: 30,
+    negative: 52,
   },
 };
 const SentimentBar = ({ sentiment }) => {
@@ -594,8 +594,8 @@ function LensCard({ item, index }) {
 function ReportView({ result }) {
   const [activeTab, setActiveTab] = useState("dashboard");
   // const totalCount = result?.reduce((sum, r) => sum + r.count, 0) ?? 0;
-  const totalCount ="2,231"
-  
+  const totalCount = "2,231"
+
   const orderedResult = (() => {
     if (!result) return result;
     const arr = [...result];
@@ -608,7 +608,7 @@ function ReportView({ result }) {
   })();
   const competitorData = [
     {
-      lens: "Power Reliability & Outages",
+      lens: "Product Quality & Reliability",
       ourBrand: 28.40,
       competitor: 24,
     },
@@ -670,7 +670,7 @@ function ReportView({ result }) {
   ];
   const strengths = [
     {
-      lens: "Billing & Payments",
+      lens: "After-Sales Service & Repairs",
       insight:
         "The brand demonstrates stronger engagement by consistently acknowledging customer queries and complaints compared to competitors.",
     },
@@ -818,8 +818,8 @@ function ReportView({ result }) {
         </div>
       </div>
 
-      <div style={{ marginTop: 13,marginBottom: 12 , fontSize: 14, color: "#666" }}>
-        Markets: <strong>North</strong> 32% · <strong>East</strong> 22% · <strong>West</strong> 24% · <strong>South</strong> 22% 
+      <div style={{ marginTop: 13, marginBottom: 12, fontSize: 14, color: "#666" }}>
+        Markets: <strong>North</strong> 32% · <strong>East</strong> 22% · <strong>West</strong> 24% · <strong>South</strong> 22%
       </div>
 
       <div

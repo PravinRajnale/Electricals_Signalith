@@ -11,22 +11,22 @@ const COUNT_BADGE_STYLES = [
 ];
 
 const THEME_PCTS = {
-    "Power Reliability & Outages": [30, 20, 15, 20, 15],
-    "Billing & Payments": [32, 28, 22, 18],
-    "Customer Service & Requests": [34, 26, 22, 18],
-    "Smart Meters": [30, 26, 24, 20],
-    "Outage Communication": [35, 27, 22, 16],
-    "Tariffs & Charges": [34, 28, 22, 16],
-    "Rooftop Solar": [32, 28, 22, 18],
-    "Employee Voice": [36, 26, 22, 16],
-    "Digital Experience (App & Web)": [38, 28, 20, 14],
-    "Sustainability & Brand Trust": [34, 28, 22, 16],
-    "Safety & Scam Alert": [46, 26, 16, 12],
-    "EV Charging": [40, 28, 20, 12],
+    "Product Quality & Reliability": [34, 24, 24, 18],
+    "After-Sales Service & Repairs": [36, 24, 22, 18],
+    "Warranty & Replacement": [32, 28, 22, 18],
+    "Product Performance & Features": [30, 20, 28, 22],
+    "Installation & Technician Experience": [34, 28, 20, 18],
+    "Delivery & Order Experience": [36, 26, 20, 18],
+    "Price & Value for Money": [34, 24, 22, 20],
+    "Energy Savings & Sustainability": [38, 20, 26, 16],
+    "Design & Aesthetics": [40, 22, 22, 16],
+    "Counterfeits & Dealer Practices": [34, 26, 22, 18],
+    "Safety Concerns": [38, 24, 22, 16],
+    "Employee & Channel Partner Voice": [32, 26, 24, 18],
 };
 
 const LENS_DEFINITIONS = {
-    "Power Reliability & Outages":
+    "Product Quality & Reliability":
         "Measures the presence of potentially misleading, exaggerated, or unverified information about the brand circulating on social media.",
     "Billing & Payments":
         "Measures whether the brand acknowledges customer queries, complaints, or issues in comments and how consistently it provides responses.",
@@ -53,7 +53,7 @@ const LENS_DEFINITIONS = {
 };
 
 const LENS_TO_FILE = {
-    "Power Reliability & Outages": "Suspicious-Claims-Information.xlsx",
+    "Product Quality & Reliability": "Suspicious-Claims-Information.xlsx",
     "Billing & Payments": "Response-Accountability.xlsx",
     "Customer Service & Requests": "Customer-Escalation-Signals.xlsx",
     "Smart Meters": "Resolution-Orientation.xlsx",
@@ -69,195 +69,183 @@ const LENS_TO_FILE = {
 
 const DEFAULT_DATA = [
     {
-        lens: "Power Reliability & Outages",
-        count: 243,
-        percentage: 11,
-        "top_themes": [
-            "Frequent power cuts in hot, humid weeks",
-            "Voltage fluctuation & appliance damage",
-            "Long restoration after storms/rain",
-            "Repeated night-time tripping"
-        ],
-        key_insights: [
-            "High volume of unverified claims circulating in comment threads",
-            "Users frequently cite unofficial sources as evidence",
-            "Brand has not issued formal clarifications on key disputed claims",
-        ],
-    },
-    {
-        lens: "Billing & Payments",
-        count: 198,
-        percentage: 9,
+        lens: "Product Quality & Reliability",
+        count: 362,
+        percentage: 16,
         top_themes: [
-            "Unanswered queries",
-            "Delayed responses",
-            "Generic auto-replies",
-            "Missed escalations",
+            "BLDC fan stops or slows after voltage fluctuation",
+            "Early failure within months",
+            "Humming or noise after a few months",
+            "Wobbling or blade imbalance"
         ],
         key_insights: [
-            "Only 38% of direct queries received a brand response",
-            "Average response time exceeds 48 hours",
-            "Generic replies dominate over personalised engagement",
+            "Complaints that BLDC fans stop or slow down after voltage fluctuations roughly tripled in six weeks. They cluster in one model series bought between March and May 2026, and in cities with unstable supply (Patna, Lucknow, Kolkata).",
+            "The same fault appears in service-centre logs, e-commerce reviews and dealer returns. This cross-source pattern points to a likely component issue, not misuse, and was visible weeks before it reached the product's star rating."
         ],
     },
     {
-        lens: "Customer Service & Requests",
-        count: 187,
-        percentage: 8,
+        lens: "After-Sales Service & Repairs",
+        count: 336,
+        percentage: 15,
         top_themes: [
-            "Repeat complaint loops",
-            "Demand for supervisor",
-            "Refund escalations",
-            "Unresolved service issues",
+            "Technician visit delays",
+            "Repeat visits for the same fault",
+            "Spare parts not available",
+            "Service centre unreachable"
         ],
         key_insights: [
-            "Recurring complainants represent 22% of escalation volume",
-            "Refund-related escalations doubled in the last 30 days",
-            "No visible resolution path communicated publicly",
+            "The median wait for a technician visit is about 5 days. Customers start posting publicly after the second missed appointment.",
+            "'Spare part not available' complaints overlap with the BLDC fault cluster, so service capacity and product quality are compounding each other."
         ],
     },
     {
-        lens: "Smart Meters",
-        count: 176,
-        percentage: 8,
+        lens: "Warranty & Replacement",
+        count: 228,
+        percentage: 10,
         top_themes: [
-            "Support contact shared",
-            "Issue acknowledged",
-            "Follow-up promised",
-            "Directed to DMs",
+            "Warranty claim rejected",
+            "Replacement delays",
+            "Proof of purchase / bill disputes",
+            "Confusion over warranty on online purchases"
         ],
         key_insights: [
-            "60% of brand replies include actionable next steps",
-            "Support redirection to DMs is the most common resolution tactic",
-            "Public resolution rate remains low at under 20%",
+            "Rejected claims peak in the weeks after sale events, when online buyers find that their invoice or registration isn't accepted.",
+            "Customers who get a fast replacement often post positive follow-ups, so warranty handling is one of the quickest ways to win back a detractor."
         ],
     },
     {
-        lens: "Outage Communication",
-        count: 165,
-        percentage: 7,
-        top_themes: [
-            "Delivery vs claims gap",
-            "Quality inconsistency",
-            "Pricing promise breach",
-            "Service expectation mismatch",
-        ],
-        key_insights: [
-            "Users frequently cite gap between ad promises and reality",
-            "Product quality mentions skew 3:1 negative",
-            "Delivery timeframe complaints surged after recent campaign",
-        ],
-    },
-    {
-        lens: "Tariffs & Charges",
+        lens: "Product Performance & Features",
         count: 212,
         percentage: 10,
         top_themes: [
-            "Fake job postings",
-            "Impersonation accounts",
-            "Fraudulent contact numbers",
-            "Phishing links shared",
+            "Strong air delivery",
+            "Remote and smart features loved",
+            "Remote stops working",
+            "Air delivery lower than claimed"
         ],
         key_insights: [
-            "3 active impersonation accounts identified across platforms",
-            "Fraudulent helpline numbers appearing in comment sections",
-            "Users reporting unsolicited messages from fake brand handles",
+            "Air delivery is the most praised attribute, and reviews comparing it favourably with other brands get the most 'helpful' votes.",
+            "Remote failures are the main drag on an otherwise positive lens, and they are often fixed by a simple battery or pairing step that customers don't know about."
         ],
     },
     {
-        lens: "Rooftop Solar",
-        count: 154,
-        percentage: 7,
-        top_themes: [
-            "Dismissive replies",
-            "Condescending tone",
-            "Off-brand language",
-            "Overly formal responses",
-        ],
-        key_insights: [
-            "15% of brand replies flagged for tone inconsistency",
-            "Dismissive language observed in high-traffic complaint threads",
-            "Community managers appear undertrained on empathy protocols",
-        ],
-    },
-    {
-        lens: "Employee Voice",
-        count: 143,
-        percentage: 6,
-        top_themes: [
-            "Hidden fees undisclosed",
-            "Unclear T&C references",
-            "Missing disclaimers",
-            "No clarification on outages",
-        ],
-        key_insights: [
-            "Users calling out lack of proactive communication on service issues",
-            "Hidden fee complaints spiked after billing cycle update",
-            "No official statement found addressing top transparency concerns",
-        ],
-    },
-    {
-        lens: "Digital Experience (App & Web)",
-        count: 178,
+        lens: "Installation & Technician Experience",
+        count: 166,
         percentage: 8,
         top_themes: [
-            "Trust erosion threads",
-            "Collective negative spikes",
-            "Loyalty questioning",
-            "Competitor comparisons",
+            "Installation charges not disclosed",
+            "Installation delayed after delivery",
+            "Unprofessional technician behaviour",
+            "Product damaged during installation"
         ],
         key_insights: [
-            "Three high-engagement threads show cascading negative sentiment",
-            "Brand loyalists declining as detractors rise in comment volume",
-            "Competitor mentions increasing in dissatisfied user threads",
+            "'Hidden installation charges' is the top installation complaint and peaks after online sale events.",
+            "Delays between delivery and installation leave customers with a boxed fan for days, a frequent trigger for angry posts."
         ],
     },
     {
-        lens: "Sustainability & Brand Trust",
-        count: 132,
+        lens: "Delivery & Order Experience",
+        count: 172,
+        percentage: 8,
+        top_themes: [
+            "Damaged on delivery",
+            "Late delivery during sale events",
+            "Wrong model delivered",
+            "Return pickup delays"
+        ],
+        key_insights: [
+            "Delivery complaints spike during festive sale weeks, when volumes peak and packaging damage rises.",
+            "Customers rarely separate the marketplace from the brand, so delivery failures land on the brand's rating."
+        ],
+    },
+    {
+        lens: "Price & Value for Money",
+        count: 164,
+        percentage: 7,
+        top_themes: [
+            "Price higher than other brands",
+            "Price increase this season",
+            "Discounts only online, not at dealers",
+            "Confusion between MRP and selling price"
+        ],
+        key_insights: [
+            "Price is rarely the main complaint on its own. It becomes one when combined with a quality or service failure ('paid premium, got poor service').",
+            "Gaps between online and dealer prices push customers to buy online, then blame dealers for not matching."
+        ],
+    },
+    {
+        lens: "Energy Savings & Sustainability",
+        count: 128,
         percentage: 6,
         top_themes: [
-            "Spam left unmoderated",
-            "Abusive comments unaddressed",
-            "Deleted user complaints",
-            "Inconsistent moderation",
+            "BLDC electricity bill savings",
+            "5-star energy rating appreciated",
+            "Savings lower than claimed",
+            "Packaging waste"
         ],
         key_insights: [
-            "Spam accounts active for 48+ hours without removal",
-            "Abusive replies to customer complaints remain visible",
-            "Selective deletion creating perception of censorship",
+            "Customers share electricity bills showing BLDC savings. This is authentic, high-engagement advocacy content ahead of summer.",
+            "When the BLDC fault hits, the savings story turns into a 'not worth it' narrative, so fixing quality protects this strength."
         ],
     },
     {
-        lens: "Safety & Scam Alert",
-        count: 443,
-        percentage: 20,
+        lens: "Design & Aesthetics",
+        count: 112,
+        percentage: 5,
         top_themes: [
-            "Incorrect product info spread",
-            "Rumours about brand actions",
-            "Outdated info circulating",
-            "No official counter-narrative",
+            "Premium look and finish",
+            "Colour options match home decor",
+            "Finish fading or peeling",
+            "Limited designs in the budget range"
         ],
         key_insights: [
-            "Highest-volume lens — misinformation driving 20% of all flagged mentions",
-            "Brand has issued zero public corrections in the last 14 days",
-            "Viral rumour thread accumulated 4,200+ engagements without response",
+            "Photos of installed fans in decorated homes are the most liked brand content created by customers.",
+            "Buyers in the budget range ask for the same designs at lower prices, which is a clear product opportunity."
         ],
     },
     {
-        lens: "EV Charging",
-        count: 443,
-        percentage: 20,
+        lens: "Counterfeits & Dealer Practices",
+        count: 96,
+        percentage: 4,
         top_themes: [
-            "Incorrect product info spread",
-            "Rumours about brand actions",
-            "Outdated info circulating",
-            "No official counter-narrative",
+            "Fake or duplicate products sold online",
+            "Dealers charging above MRP",
+            "Dealers pushing other brands",
+            "Grey-market products without warranty"
         ],
         key_insights: [
-            "Highest-volume lens — misinformation driving 20% of all flagged mentions",
-            "Brand has issued zero public corrections in the last 14 days",
-            "Viral rumour thread accumulated 4,200+ engagements without response",
+            "Fake-product listings rose sharply in the last four weeks, mostly on smaller marketplaces and social sellers.",
+            "Customers who buy fakes discover it only when their warranty claim is rejected, and then blame the brand."
+        ],
+    },
+    {
+        lens: "Safety Concerns",
+        count: 75,
+        percentage: 3,
+        top_themes: [
+            "Burning smell or overheating",
+            "Electric shock from product body",
+            "Sparking at switch or regulator",
+            "Water heater leak or pressure issue"
+        ],
+        key_insights: [
+            "Volume is low, but every mention carries high reputational and legal risk. Each one needs a same-day response and a service visit.",
+            "Water heater safety mentions are starting to appear as winter begins, which is a seasonal risk to watch."
+        ],
+    },
+    {
+        lens: "Employee & Channel Partner Voice",
+        count: 180,
+        percentage: 8,
+        top_themes: [
+            "Spare-part shortages at service centres",
+            "Technician workload in peak season",
+            "Dealer margin and credit pressure",
+            "Training gaps on new BLDC products"
+        ],
+        key_insights: [
+            "Technicians and dealers flagged the BLDC returns and missing spare parts before customers went public. Internal voices were the earliest warning signal.",
+            "Training gaps on BLDC products."
         ],
     },
 ];

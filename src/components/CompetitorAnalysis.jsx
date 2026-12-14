@@ -15,31 +15,18 @@ const SERIES = [
 
 
 const DEFAULT_LENSES = [
-
-  { label: "Power Reliability & Outages", brand: -82, peerA: -70, peerB: -88, peerC: -78 },
-
-  { label: "Billing & Payments", brand: -74, peerA: -79, peerB: -64, peerC: -78 },
-
-  { label: "Customer Service & Requests", brand: -68, peerA: -62, peerB: -73, peerC: -60 },
-
-  { label: "Smart Meters", brand: -68, peerA: -55, peerB: -73, peerC: -70 },
-
-  { label: "Outage Communication", brand: 8, peerA: -30, peerB: -40, peerC: -35 },
-
-  { label: "Tariffs & Charges", brand: -71, peerA: -74, peerB: -66, peerC: -73 },
-
-  { label: "Rooftop Solar", brand: 12, peerA: 0, peerB: -11, peerC: 4 },
-
-  { label: "Employee Voice", brand: -53, peerA: -50, peerB: -60, peerC: -45 },
-
-  { label: "Digital Experience (App & Web)", brand: -67, peerA: -58, peerB: -70, peerC: -52 },
-
-  { label: "Sustainability & Brand Trust", brand: 34, peerA: 10, peerB: -6, peerC: 0 },
-
-  { label: "Safety & Scam Alerts", brand: -53, peerA: -45, peerB: -58, peerC: -50 },
-
-  { label: "EV Charging", brand: -70, peerA: -60, peerB: -80, peerC: -72 },
-
+  { label: "Product Quality & Reliability", brand: -79, peerA: -62, peerB: -70, peerC: -66 },
+  { label: "After-Sales Service & Repairs", brand: -73, peerA: -70, peerB: -62, peerC: -76 },
+  { label: "Warranty & Replacement", brand: -68, peerA: -66, peerB: -60, peerC: -72 },
+  { label: "Product Performance & Features", brand: 22, peerA: 30, peerB: 15, peerC: 10 },
+  { label: "Installation & Technician Experience", brand: -60, peerA: -55, peerB: -62, peerC: -50 },
+  { label: "Delivery & Order Experience", brand: -58, peerA: -56, peerB: -60, peerC: -58 },
+  { label: "Price & Value for Money", brand: -46, peerA: -40, peerB: -50, peerC: -36 },
+  { label: "Energy Savings & Sustainability", brand: 38, peerA: 25, peerB: 20, peerC: 8 },
+  { label: "Design & Aesthetics", brand: 40, peerA: 30, peerB: 45, peerC: 20 },
+  { label: "Counterfeits & Dealer Practices", brand: -68, peerA: -60, peerB: -66, peerC: -72 },
+  { label: "Safety Concerns", brand: -80, peerA: -74, peerB: -82, peerC: -78 },
+  { label: "Employee & Channel Partner Voice", brand: -34, peerA: -40, peerB: -38, peerC: -45 }
 ];
 
 const LEADS = [
@@ -51,13 +38,9 @@ const LEADS = [
     tone: "text-lime-800",
 
     items: [
-
-      ["Outage Communication", "proactive alerts give it the only positive score in the peer set (+8 vs peer average −35)."],
-
-      ["Sustainability & Brand Trust", "the group's legacy gives a clear trust advantage (+34 vs peer best +10)."],
-
-      ["Rooftop Solar", "a positive savings narrative, ahead of all peers."],
-
+      ["Energy Savings", "+38, ahead of all peers (best peer +25)."],
+      ["Design & Aesthetics", "+40, second only to Peer B (+45)."],
+      ["Employee & Channel Voice", "-34, ahead of all three peers."]
     ],
 
   },
@@ -70,11 +53,9 @@ const LEADS = [
 
     items: [
 
-      ["Power Reliability", "Peer A is perceived as more stable (−70 vs −82)."],
-
-      ["Smart Meters", "Peer A's rollout attracts far less 'meter running fast' backlash (−55 vs −68)."],
-
-      ["Digital Experience", "Peer C's app draws fewer complaints (−52 vs −67)."],
+      ["Product Quality", "the brand is weakest (-79 vs -62 to -70), driven by the BLDC fault."],
+      ["After-Sales Service", "Peer B is ahead (-62 vs -73)."],
+      ["Product Performance", "Peer A's air delivery is praised more (+30 vs +22)."]
 
     ],
 

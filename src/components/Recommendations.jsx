@@ -1,61 +1,167 @@
 import React from "react";
-const amplify = [
+/* =====================  TOP HALF: ACTION COLUMNS  ===================== */
+const columns = [
     {
-        title: "Turn near-zero solar bill screenshots into a customer-stories campaign",
-        signal:
-            "Signal: Bill savings are the top Rooftop Solar theme (33%), and 48% of mentions are positive",
-        owner: "Marketing",
-        priority: "High",
+        heading: "Product & Quality",
+        cards: [
+            {
+                tag: "Fix",
+                title:
+                    "Send the BLDC 'stops or slows after voltage fluctuation' cluster to Quality & R&D for root-cause analysis on the affected model series",
+                signal:
+                    "Signal: 34% of Product Quality mentions; tripled in six weeks; same fault in reviews, service logs and dealer returns",
+                owner: "Quality & R&D",
+                priority: "Critical",
+            },
+            {
+                tag: "Fix",
+                title:
+                    "Proactively check or replace units from the affected series sold March-May 2026, starting in high-fluctuation cities",
+                signal:
+                    "Signal: Cluster concentrated in Patna, Lucknow and Kolkata",
+                owner: "Quality / Service",
+                priority: "High",
+            },
+        ],
     },
     {
-        title:
-            "Promote outage alerts with a 'Know before it goes dark' push for WhatsApp opt-ins",
-        signal:
-            "Signal: Proactive alerts are the top Outage Communication theme (34%), the brand's lead over peers",
-        owner: "Comms",
-        priority: "High",
+        heading: "Service & Warranty",
+        cards: [
+            {
+                tag: "Fix",
+                title:
+                    "Stock fault-specific spare parts in hotspot cities and set a 48-hour repair target",
+                signal:
+                    "Signal: Median technician wait of about 5 days; spare-part shortages flagged by technicians",
+                owner: "Service",
+                priority: "High",
+            },
+            {
+                tag: "Fix",
+                title:
+                    "Launch digital warranty registration with clear rules for online purchases",
+                signal:
+                    "Signal: Warranty rejections peak after sale events",
+                owner: "Service / E-commerce",
+                priority: "High",
+            },
+            {
+                tag: "Fix",
+                title:
+                    "Publish installation charges upfront at checkout and on the invoice",
+                signal:
+                    "Signal: 'Hidden installation charges' is 34% of installation complaints",
+                owner: "Service",
+                priority: "Medium",
+            },
+        ],
     },
     {
-        title:
-            "Lead brand content with group trust and community impact, avoiding outage weeks",
-        signal:
-            "Signal: Brand Trust is 55% positive; scepticism rises when green posts go out during outages",
-        owner: "Brand / Comms",
-        priority: "Medium",
+        heading: "Marketing & E-commerce",
+        cards: [
+            {
+                tag: "Amplify",
+                title:
+                    "Turn customer bill-savings stories into a pre-summer BLDC campaign (after the fault is fixed)",
+                signal:
+                    "Signal: Energy Savings is the most positive lens (+38)",
+                owner: "Marketing",
+                priority: "Medium",
+            },
+            {
+                tag: "Amplify",
+                title:
+                    "Feature customer home photos and colour options in product listings",
+                signal:
+                    "Signal: Design & Aesthetics is 60% positive; home photos are the most liked customer content",
+                owner: "E-commerce",
+                priority: "High",
+            },
+            {
+                tag: "Fix",
+                title:
+                    "Add a 30-second 'remote pairing and battery' tip video to listings and in the box",
+                signal:
+                    "Signal: Remote failures are 28% of Performance mentions and are often a set-up issue",
+                owner: "E-commerce / CX",
+                priority: "Medium",
+            },
+        ],
+    },
+    {
+        heading: "Channel & Brand Protection",
+        cards: [
+            {
+                tag: "Fix",
+                title:
+                    "Run takedowns on fake listings and add 'authorised seller' badges",
+                signal:
+                    "Signal: Counterfeits are MEDIUM · NEW, rising in the last four weeks",
+                owner: "Legal / E-commerce",
+                priority: "High",
+            },
+            {
+                tag: "Watch",
+                title:
+                    "Make dealer and technician feedback a standing early-warning feed for Quality",
+                signal:
+                    "Signal: Channel partners flagged the BLDC returns before customers went public",
+                owner: "Sales / Quality",
+                priority: "Medium",
+            },
+        ],
     },
 ];
-const fix = [
-    {
-        title: "Launch smart meter myth-busting videos plus an in-app daily usage nudge",
-        signal:
-            "Signal: 'Meter running fast' is 41% of Smart Meter mentions, and mentions doubled in the last four weeks",
-        owner: "Comms + CX",
-        priority: "High",
-    },
-    {
-        title: "Share an estimated restoration time in every unplanned-outage reply",
-        signal:
-            "Signal: 'No restoration time' is 28% of Outage Communication mentions and flips sentiment fast",
-        owner: "CX / Operations",
-        priority: "High",
-    },
-    {
-        title:
-            "Fast-track 'payment not reflected' cases within 24h to stop disconnection escalations",
-        signal:
-            "Signal: 21% of billing complaints; these are the fastest-escalating threads on X",
-        owner: "CX",
-        priority: "High",
-    },
-    {
-        title: "Pin official helpline numbers and reply to scam-check queries within 1 hour",
-        signal:
-            "Signal: New fake disconnection SMS wave since late October; median reply time is about 9 hours",
-        owner: "Comms / Security",
-        priority: "High",
-    },
-];
-const weeklyMentions = [10, 11, 12, 12, 13, 12, 14, 15, 17, 21, 25, 29, 35];
+const TAG_STYLES = {
+    Amplify: "bg-green-700",
+    Fix: "bg-red-700",
+    Watch: "bg-orange-600",
+};
+const PRIORITY_STYLES = {
+    High: "bg-slate-700 text-white",
+    Medium: "bg-slate-700 text-white",
+    Low: "bg-slate-500 text-white",
+    Critical: "bg-slate-700 text-white"
+};
+function ActionCard({ tag, title, signal, owner, priority }) {
+    return (
+        <article className="rounded-md bg-white px-4 py-3.5 shadow-sm ring-1 ring-black/5">
+            <span
+                className={`inline-block rounded px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white ${TAG_STYLES[tag]}`}
+            >
+                {tag}
+            </span>
+            <h4 className="mt-2 text-[15px] font-semibold leading-snug text-gray-900">
+                {title}
+            </h4>
+            <p className="mt-1.5 text-xs leading-relaxed text-gray-900">{signal}</p>
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+                <span className="rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700">
+                    {owner}
+                </span>
+                <span
+                    className={`rounded-full px-3 py-1 text-xs font-semibold ${PRIORITY_STYLES[priority]}`}
+                >
+                    {priority}
+                </span>
+            </div>
+        </article>
+    );
+}
+function ActionColumn({ heading, cards }) {
+    return (
+        <div>
+            <h3 className="mb-3 text-base font-bold text-slate-800">{heading}</h3>
+            <div className="space-y-3">
+                {cards.map((c) => (
+                    <ActionCard key={c.title} {...c} />
+                ))}
+            </div>
+        </div>
+    );
+}
+/* =====================  BOTTOM HALF: NEXT 60 DAYS  ===================== */
+const weeklyMentions = [18, 19, 20, 21, 22, 23, 24, 25, 30, 34, 38, 42, 43];
 const weekLabels = {
     0: "1 Sep",
     2: "15 Sep",
@@ -67,70 +173,71 @@ const weekLabels = {
 };
 const watchList = [
     {
-        when: "Dec 2026",
-        topic: "Smart meter rollout to new areas:",
-        text: "So far, 'fast meter' posts have risen within about 2 weeks of installation starting in each new area. Explainers should go out before installation, not after.",
-    },
-    {
-        when: "Mid-Dec – Jan",
-        topic: "Winter fog and evening peak demand:",
-        text: "Fog-related tripping and evening peaks typically lift outage complaints in North India. Gaps in restoration time will show up first in Outage Communication.",
+        when: "Ongoing",
+        topic: "Track the BLDC fix:",
+        text: "Watch weekly complaints for the affected series. The target is a clear downward trend before summer demand starts.",
     },
     {
         when: "Dec – Jan",
-        topic: "Annual tariff filings and public hearings:",
-        text: "Expect Tariffs & Charges spikes around hearing dates and the media coverage that follows.",
+        topic: "Winter water-heater season:",
+        text: "Water heater leak, heating and pressure complaints rise. Route any safety mention within the same day.",
     },
     {
-        when: "Early Jan",
-        topic: "Year-end bill runs:",
-        text: "Billing complaints peak in the week after each bill run. The 24-hour 'payment not reflected' fast-track should be live before then.",
+        when: "Late Dec – Jan",
+        topic: "Year-end and Republic Day sales:",
+        text: "Expect spikes in delivery damage, installation delays and warranty confusion for online buyers.",
+    },
+    {
+        when: "Jan – Feb",
+        topic: "Pre-summer dealer stocking:",
+        text: "The fix must reach dealer stock before the season. Dealer feedback will show first whether it worked.",
     },
     {
         when: "Ongoing",
-        topic: "Scam SMS wave:",
-        text: "The late-October disconnection-SMS wave is still growing. Expect it to be reused around bill due dates.",
+        topic: "Counterfeit listings ahead of summer:",
+        text: "Fake fan listings usually grow before peak season. Keep takedowns running.",
     },
     {
-        when: "Late Dec",
-        topic: "Holiday highway travel:",
-        text: "Higher EV charger use. Posts about offline chargers spread fast in EV owner groups.",
+        when: "Feb",
+        topic: "Summer campaign planning:",
+        text: "Use the strengths (energy savings, design, air delivery) once quality signals are back to normal.",
     },
 ];
 const monitoring = [
     {
         title: "Real-time alerts",
-        text: "Brand × Smart Meter, Outage and Scam topics. Alert when a lens's weekly negative share passes 80% or a single post passes 1,000 shares, with a separate alert for posts that tag regulators or the grievance forum.",
+        text: "Product-fault keywords by model and series. Alert when weekly complaints for any model rise more than 50%, and send any safety mention to Quality and Service within 1 hour.",
     },
     {
-        title: "Peer benchmark",
-        text: "A weekly net-sentiment view against Peer Utilities A, B and C, so leadership can see whether the smart-meter and reliability gaps to Peer A are closing.",
+        title: "Competitor benchmark",
+        text: "A weekly net-sentiment view against Peer Brands A, B and C by lens and product category, so leadership can see whether the quality gap is closing.",
     },
     {
-        title: "Social & employee listening",
-        text: "Track engagement, not just volume, by platform. Flag when journalists, influencers or employees join a topic, which marks the shift from customer complaints to a public story.",
+        title: "Service and Channel listening",
+        text: "Combine service logs, dealer feedback and reviews in one view.This cross-source match is what catches product faultsbefore ratings drop.",
     },
 ];
 function MentionsChart() {
+    // Plot area: x 40–510, y 20–260 inside a 520 × 300 viewBox
     const left = 40;
     const top = 20;
     const plotW = 470;
     const plotH = 240;
-    const max = 40;
+    const max = 50;
     const slot = plotW / weeklyMentions.length;
     const barW = 24;
     const lastFour = weeklyMentions.length - 4;
     const yFor = (v) => top + plotH - (v / max) * plotH;
     const xFor = (i) => left + slot * i + (slot - barW) / 2;
-    const videoIdx = lastFour; 
+    const videoIdx = lastFour; // week of 3 Nov
     return (
         <svg
             viewBox="0 0 520 300"
             className="h-auto w-full"
             role="img"
-            aria-label="Smart Meters mentions per week, rising from about 10 in early September to 35 in the week of 24 November"
+            aria-label="Youth Access Concerns mentions per week, rising from about 10 in early September to 25 in the week of 24 November"
         >
-            {[0, 5, 10, 15, 20, 25, 30, 35, 40].map((t) => (
+            {[0, 10, 20, 30, 40, 50].map((t) => (
                 <g key={t}>
                     <line
                         x1={left}
@@ -184,16 +291,15 @@ function MentionsChart() {
                 );
             })}
             <text
-                x={230}
-                y={72}
+                x={225}
+                y={58}
                 textAnchor="middle"
                 className="fill-gray-500 text-[9px]"
             >
-                Video posted 3 Nov
-            </text>
+                BLDC fault cluster emerges            </text>
             <line
                 x1={262}
-                y1={78}
+                y1={64}
                 x2={xFor(videoIdx) + 4}
                 y2={yFor(weeklyMentions[videoIdx]) - 4}
                 className="stroke-gray-400"
@@ -210,19 +316,18 @@ function WatchSection() {
                     Dec 2026 – Jan 2027
                 </span>
             </h2>
-            <div className="mt-4 grid grid-cols-1 gap-6 rounded-md bg-white p-5 shadow-sm ring-1 ring-black/5 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
-                <figure>
-                    <figcaption className="mb-2 text-xs text-gray-500">
-                        Smart Meters: mentions per week
+            <div className="mt-4 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+                <figure className="rounded-md bg-white p-5 shadow-sm ring-1 ring-black/5">
+                    <figcaption className="mb-2 text-xs italic text-gray-500">
+                        Product Quality & Reliability: mentions per week
                     </figcaption>
                     <MentionsChart />
                     <p className="mt-2 text-xs text-gray-500">
-                        Mentions doubled in the final four weeks (17 → 35 a week). The jump
-                        follows a widely shared 'meter doubles your bill' video posted on 3
-                        Nov.
+                        Mentions more than doubled (18 → 43 a week), driven by BLDC fans stopping
+                        or slowing after voltage fluctuations in one model series.
                     </p>
                 </figure>
-                <ul className="space-y-3">
+                <ul className="space-y-3 rounded-md bg-white p-5 shadow-sm ring-1 ring-black/5">
                     {watchList.map((w) => (
                         <li
                             key={w.topic}
@@ -231,7 +336,7 @@ function WatchSection() {
                             <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-gray-500" />
                             <span>
                                 <strong className="font-semibold text-gray-900">
-                                    {w.when} | {w.topic}
+                                    {w.when} · {w.topic}
                                 </strong>{" "}
                                 {w.text}
                             </span>
@@ -239,7 +344,7 @@ function WatchSection() {
                     ))}
                 </ul>
             </div>
-            <h3 className="mb-3 mt-6 text-base font-bold text-gray-900">
+            <h3 className="mb-3 mt-6 text-base font-bold italic text-gray-900">
                 Recommended monitoring set-up
             </h3>
             <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
@@ -248,7 +353,7 @@ function WatchSection() {
                         key={m.title}
                         className="overflow-hidden rounded-md bg-white shadow-sm ring-1 ring-black/5"
                     >
-                        <div className="bg-teal-700 px-4 py-2 text-sm font-bold text-white">
+                        <div className="bg-teal-700 px-4 py-2 text-sm font-bold italic text-white">
                             {m.title}
                         </div>
                         <p className="px-4 py-3 text-sm leading-relaxed text-gray-600">
@@ -260,74 +365,15 @@ function WatchSection() {
         </section>
     );
 }
-const PRIORITY_STYLES = {
-    amplify: {
-        High: "bg-lime-700 text-white",
-        Medium: "bg-lime-700 text-white",
-        Low: "bg-lime-600 text-white",
-    },
-    fix: {
-        High: "bg-red-700 text-white",
-        Medium: "bg-orange-600 text-white",
-        Low: "bg-amber-600 text-white",
-    },
-};
-function ActionCard({ title, signal, owner, priority, variant }) {
-    return (
-        <article className="rounded-md bg-white/80 px-5 py-4 shadow-sm ring-1 ring-black/5">
-            <h4 className="text-[15px] font-bold leading-snug text-gray-900">
-                {title}
-            </h4>
-            <p className="mt-1.5 text-xs leading-relaxed text-gray-500">{signal}</p>
-            <div className="mt-3 flex flex-wrap items-center gap-2">
-                <span className="rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700">
-                    {owner}
-                </span>
-                <span
-                    className={`rounded-full px-3 py-1 text-xs font-semibold ${PRIORITY_STYLES[variant][priority]}`}
-                >
-                    {priority}
-                </span>
-            </div>
-        </article>
-    );
-}
-function Column({ heading, sub, items, variant, headingColor, bg }) {
-    return (
-        <div className={`rounded-lg p-5 ${bg}`}>
-            <h3 className={`text-sm font-bold uppercase tracking-widest ${headingColor}`}>
-                {heading}
-            </h3>
-            <p className="mb-4 mt-1 text-xs text-gray-500">{sub}</p>
-            <div className="space-y-3">
-                {items.map((item) => (
-                    <ActionCard key={item.title} variant={variant} {...item} />
-                ))}
-            </div>
-        </div>
-    );
-}
 export default function Recommendations() {
     return (
         <section className="w-full">
-            <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
-                <Column
-                    heading="Amplify"
-                    sub="Positive narratives to push"
-                    items={amplify}
-                    variant="amplify"
-                    headingColor="text-lime-700"
-                    bg="bg-lime-50"
-                />
-                <Column
-                    heading="Fix"
-                    sub="Issues to resolve at the root"
-                    items={fix}
-                    variant="fix"
-                    headingColor="text-red-700"
-                    bg="bg-red-50"
-                />
+            <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4">
+                {columns.map((col) => (
+                    <ActionColumn key={col.heading} {...col} />
+                ))}
             </div>
+
             <WatchSection />
         </section>
     );
